@@ -1,0 +1,1 @@
+Welcome to the safesteps-hardware wiki! This wiki contains information about our Arduino micro, the ESP32, BTLE protocols, setting up a server application on the ESP32, sending and receiving packets of information between server and client, and sending information between the ESP32 and the internet.
